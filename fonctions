@@ -29,3 +29,15 @@ if __name__ == "__main__":
     # 3. Appel de la fonction puissance
     res_puissance = puissance(x, y)
     print(f"{x} à la puissance {y} : {res_puissance}")
+
+import math
+
+def racine_carree(n)
+    Calcule et retourne la racine carrée d'un entier positif ou nul.
+    if n  0
+        raise ValueError(Impossible de calculer la racine carrée d'un nombre négatif.)
+    return math.sqrt(n)
+
+# --- Exemple d'utilisation ---
+nombre = 25
+print(fLa racine carrée de {nombre} est  {racine_carree(nombre)})
